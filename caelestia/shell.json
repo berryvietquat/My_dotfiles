@@ -1,0 +1,56 @@
+{
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 1.0196319580078128
+            }
+        },
+        "padding": {
+            "scale": 0.801540732686034
+        },
+        "rounding": {
+            "scale": 1.588204401189631
+        },
+        "spacing": {
+            "scale": 0.46116809187264274
+        },
+        "transparency": {
+            "base": 0.8517230329842402
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "background": {
+                "enabled": true,
+                "opacity": 0.700522171823602
+            },
+            "enabled": true,
+            "invertColors": true,
+            "position": "middle-center",
+            "shadow": {
+                "blur": 0.2783032004167194,
+                "opacity": 0.36360810932360205
+            }
+        }
+    },
+    "bar": {
+        "clock": {
+            "background": true,
+            "showDate": true,
+            "showIcon": true
+        },
+        "excludedScreens": [
+        ],
+        "status": {
+            "showBattery": true
+        },
+        "workspaces": {
+            "occupiedBg": true
+        }
+    },
+    "services": {
+        "lyricsBackend": "Auto",
+        "showLyrics": false,
+        "useTwelveHourClock": false
+    }
+}

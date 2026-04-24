@@ -1,0 +1,85 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "padding": {
+      "top": 2,
+      "right": 4
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "  ____                             "
+    },
+    {
+      "type": "custom",
+      "format": " | __ )  ___ _ __ _ __ _   _      "
+    },
+    {
+      "type": "custom",
+      "format": " |  _ \\ / _ \\ '__| '__| | | |     "
+    },
+    {
+      "type": "custom",
+      "format": " | |_) |  __/ |  | |  | |_| |     "
+    },
+    {
+      "type": "custom",
+      "format": " |____/ \\___|_|  |_|   \\__, |     "
+    },
+    {
+      "type": "custom",
+      "format": "  __     __      _ _   |___/      "
+    },
+    {
+      "type": "custom",
+      "format": "  \\ \\   / /_ _  | | | ___ _   _   "
+    },
+    {
+      "type": "custom",
+      "format": "   \\ \\ / / _` | | | |/ _ \\ | | |  "
+    },
+    {
+      "type": "custom",
+      "format": "    \\ V / (_| | | | |  __/ |_| |  "
+    },
+    {
+      "type": "custom",
+      "format": "     \\_/ \\__,_| |_|_|\\___|\\__, |  "
+    },
+    {
+      "type": "custom",
+      "format": "                          |___/   "
+    },
+    "break",
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}
